@@ -32,58 +32,53 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-11-23 by Sri Lanka Customs — 48 rates. Updated 2026-11-25.</summary>
+<summary>Table as text: published 2026-11-30 by Sri Lanka Customs — 43 rates. Updated 2026-11-30.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | LKR | weekly | 91.8284 |
-| AUD | LKR | weekly | 224.4637 |
-| BDT | LKR | weekly | 2.7131 |
-| BHD | LKR | weekly | 894.0644 |
-| BND | LKR | weekly | 261.138 |
-| BRL | LKR | weekly | 56.7783 |
-| CAD | LKR | weekly | 235.2227 |
-| CHF | LKR | weekly | 399.8646 |
-| CNH | LKR | weekly | 50.5433 |
-| CNY | LKR | weekly | 50.5577 |
-| CZK | LKR | weekly | 15.1346 |
-| DKK | LKR | weekly | 49.4902 |
-| EGP | LKR | weekly | 6.267 |
-| EUR | LKR | weekly | 369.9013 |
-| GBP | LKR | weekly | 441.4059 |
-| GHS | LKR | weekly | 28.5957 |
-| HKD | LKR | weekly | 43.0091 |
-| HUF | LKR | weekly | 0.9902 |
-| IDR | LKR | weekly | 0.0185 |
-| INR | LKR | weekly | 3.6153 |
-| JPY | LKR | weekly | 2.1178 |
-| KRW | LKR | weekly | 0.2518 |
-| KWD | LKR | weekly | 1081.3908 |
-| MMK | LKR | weekly | 0.1605 |
-| MOP | LKR | weekly | 41.7562 |
-| MUR | LKR | weekly | 7.2013 |
-| MVR | LKR | weekly | 21.8581 |
-| MYR | LKR | weekly | 82.0647 |
-| NGN | LKR | weekly | 0.2494 |
-| NOK | LKR | weekly | 34.5007 |
-| NPR | LKR | weekly | 2.2602 |
-| NZD | LKR | weekly | 185.0013 |
-| OMR | LKR | weekly | 876.0443 |
-| PGK | LKR | weekly | 75.0124 |
-| PHP | LKR | weekly | 5.2811 |
-| PKR | LKR | weekly | 1.2192 |
-| PLN | LKR | weekly | 83.3298 |
-| QAR | LKR | weekly | 92.5262 |
-| RUB | LKR | weekly | 4.1233 |
-| SAR | LKR | weekly | 89.8973 |
-| SCR | LKR | weekly | 23.6811 |
-| SEK | LKR | weekly | 33.0718 |
-| SGD | LKR | weekly | 261.138 |
-| THB | LKR | weekly | 9.9348 |
-| TWD | LKR | weekly | 10.2233 |
-| USD | LKR | weekly | 337.2858 |
-| ZAR | LKR | weekly | 19.2302 |
-| ZMW | LKR | weekly | 16.3691 |
+| AED | LKR | weekly | 91.8724 |
+| AUD | LKR | weekly | 224.7061 |
+| BDT | LKR | weekly | 2.7047 |
+| BHD | LKR | weekly | 894.9192 |
+| BND | LKR | weekly | 261.6884 |
+| BRL | LKR | weekly | 59.6081 |
+| CAD | LKR | weekly | 237.0546 |
+| CHF | LKR | weekly | 404.6615 |
+| CNH | LKR | weekly | 50.6404 |
+| CNY | LKR | weekly | 50.6449 |
+| CZK | LKR | weekly | 15.1511 |
+| DKK | LKR | weekly | 49.5546 |
+| EGP | LKR | weekly | 6.1552 |
+| EUR | LKR | weekly | 370.382 |
+| GBP | LKR | weekly | 442.697 |
+| GHS | LKR | weekly | 28.5073 |
+| HKD | LKR | weekly | 43.0643 |
+| HUF | LKR | weekly | 0.9978 |
+| IDR | LKR | weekly | 0.0184 |
+| INR | LKR | weekly | 3.6504 |
+| JOD | LKR | weekly | 475.881 |
+| JPY | LKR | weekly | 2.119 |
+| KRW | LKR | weekly | 0.2514 |
+| KWD | LKR | weekly | 1078.4851 |
+| MMK | LKR | weekly | 0.1606 |
+| MOP | LKR | weekly | 41.8098 |
+| MUR | LKR | weekly | 7.1976 |
+| MVR | LKR | weekly | 22.0987 |
+| MYR | LKR | weekly | 81.9584 |
+| NGN | LKR | weekly | 0.245 |
+| NPR | LKR | weekly | 2.2775 |
+| OMR | LKR | weekly | 876.4635 |
+| PHP | LKR | weekly | 5.295 |
+| PKR | LKR | weekly | 1.2201 |
+| PLN | LKR | weekly | 82.7482 |
+| QAR | LKR | weekly | 92.5654 |
+| RUB | LKR | weekly | 4.107 |
+| SAR | LKR | weekly | 89.9547 |
+| SGD | LKR | weekly | 261.6884 |
+| THB | LKR | weekly | 9.913 |
+| TWD | LKR | weekly | 10.2344 |
+| USD | LKR | weekly | 337.4472 |
+| ZAR | LKR | weekly | 19.3507 |
 
 </details>
 
