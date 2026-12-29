@@ -32,7 +32,7 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-28 by Sri Lanka Customs — 48 rates. Updated 2026-12-28.</summary>
+<summary>Table as text: published 2026-12-28 by Sri Lanka Customs — 49 rates. Updated 2026-12-29.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
@@ -59,6 +59,7 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 | JOD | LKR | weekly | 476.6074 |
 | JPY | LKR | weekly | 2.0893 |
 | KRW | LKR | weekly | 0.2534 |
+| KWD | LKR | weekly | 1080.5112 |
 | MMK | LKR | weekly | 0.1608 |
 | MOP | LKR | weekly | 41.8716 |
 | MUR | LKR | weekly | 7.1228 |
